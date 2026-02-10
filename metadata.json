@@ -1,0 +1,5 @@
+{
+  "name": "Sistem Pendaftaran Aset Sekolah (SPAS)",
+  "description": "Sistem pengurusan aset sekolah yang komprehensif merangkumi modul Guru dan Pegawai Aset dengan sokongan laporan KEW.PA dan dashboard dinamik.",
+  "requestFramePermissions": []
+}
